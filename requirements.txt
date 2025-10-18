@@ -1,0 +1,24 @@
+Flask
+requests==2.31.0 # Or the latest version of requests
+Flask-RESTful
+Flask-SQLAlchemy
+SQLAlchemy
+psycopg2-binary # For PostgreSQL support, if used
+python-dotenv
+Flask-CORS
+langchain
+langgraph
+langchain-core
+langchain-groq
+groq # Groq Python SDK
+langchain-openai
+playwright
+sentence-transformers
+chromadb
+PyPDF2
+pandas
+openpyxl
+SpeechRecognition
+gTTS
+pydub
+beautifulsoup4

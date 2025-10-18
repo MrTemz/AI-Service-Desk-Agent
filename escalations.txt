@@ -1,0 +1,22 @@
+2025-04-18 17:36:57.677738 | User ID: 12345 | Stage: Credit Check | Issue: Missing salary slip | Message: Hi
+2025-04-18 17:44:15.714416 | User ID: 12345 | Stage: Credit Check | Issue: Missing salary slip | Message: how can i fix my laptop charger
+2025-04-18 18:05:05.355931 | User ID: 12345 | Stage: Credit Check | Issue: Missing salary slip | Message: Hi
+2025-04-18 18:05:20.363902 | User ID: 12345 | Stage: Credit Check | Issue: Missing salary slip | Message: show me my loan status
+2025-04-18 18:15:59.026360 | User ID: 12345 | Stage: Credit Check | Issue: Missing salary slip | Message: hi
+2025-04-18 18:24:07.031944 | User ID: 12345 | Stage: Credit Check | Issue: Missing salary slip | Message: loan status
+2025-04-19 08:33:51.584612 | Session ID: 1e068f1d-c02e-4c89-98f9-f41584961dbf | Stage: Credit Check | Issue: Missing salary slip | Message: what is my loan status
+2025-04-19 08:56:37.293098 | Session ID: 1e068f1d-c02e-4c89-98f9-f41584961dbf | Stage: Credit Check | Issue: Missing salary slip | Message: what is my loan status
+2025-04-19 09:47:23.770115 | Session ID: 1e068f1d-c02e-4c89-98f9-f41584961dbf | Stage: Credit Check | Issue: Missing salary slip | Message: whats my loan status
+2025-04-19 10:05:49.551410 | Session ID: 1e068f1d-c02e-4c89-98f9-f41584961dbf | Loan ID: 96f3a0df-e442-4682-810b-a84b6b7edc9a | Stage: Credit Check | Issue: Missing salary slip | Message: status of my loan please
+2025-04-19 10:16:13.758777 | Session ID: 1e068f1d-c02e-4c89-98f9-f41584961dbf | Loan ID: LOAN-572806 | Stage: Credit Check | Issue: Missing salary slip | Message: loan status
+2025-04-19 10:22:48.179677 | Session ID: 1e068f1d-c02e-4c89-98f9-f41584961dbf | Loan ID: LOAN-812998 | Stage: Credit Check | Issue: Missing salary slip | Message: loan status
+2025-04-19 16:10:17.126455 | Session ID: 3df24296-48c8-4214-85d4-9d50093aaf87 | Loan ID: LOAN-334539 | Stage: Credit Check | Issue: Missing salary slip | Message: loan status
+2025-04-19 16:22:08.160223 | Session ID: 566d9a61-62f2-497f-9b16-8ca952fbf8df | Loan ID: LOAN-152455 | Stage: Credit Check | Issue: Missing salary slip | Message: loan status
+2025-04-21 19:16:54.428625 | Session ID: 99604620-4df6-447a-9274-a3d2eec484ec | Loan ID: LOAN-680541 | Stage: Credit Check | Issue: Missing salary slip | Message: loan status
+2025-04-22 11:30:07.491993 | Session ID: 9416d625-2e17-4539-a8ee-d7b984b0e112 | Loan ID: LOAN-859397 | Stage: Credit Check | Issue: Missing salary slip | Message: loan status
+2025-04-22 12:15:00.218510 | Session ID: 9416d625-2e17-4539-a8ee-d7b984b0e112 | Loan ID: LOAN-731946 | Stage: Credit Check | Issue: Missing salary slip | Message: status of an existing loan
+2025-04-22 12:17:05.211421 | Session ID: 9416d625-2e17-4539-a8ee-d7b984b0e112 | Loan ID: LOAN-748847 | Stage: Credit Check | Issue: Missing salary slip | Message: loan status
+2025-04-22 12:21:10.772250 | Session ID: 9416d625-2e17-4539-a8ee-d7b984b0e112 | Loan ID: LOAN-564629 | Stage: Credit Check | Issue: Missing salary slip | Message: loan status
+2025-04-22 13:27:40.157575 | Session ID: 9416d625-2e17-4539-a8ee-d7b984b0e112 | Loan ID: LOAN-124892 | Stage: Credit Check | Issue: Missing salary slip | Message: I want to get my loan status
+2025-04-23 14:54:06.710566 | Session ID: 2dba8c76-f094-41e3-958b-9bf12d851a8e | Loan ID: LOAN-567938 | Stage: Credit Check | Issue: Missing salary slip | Message: loan status
+2025-04-23 20:02:57.841865 | Session ID: 4f697f8e-4406-4b13-b06b-20d7ab7fe049 | Loan ID: LOAN-287792 | Stage: Credit Check | Issue: Missing salary slip | Message: What's my loan status?
