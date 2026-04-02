@@ -166,9 +166,7 @@ app = Flask(__name__)
 allowed_origins = [
     "http://localhost:5000",      # For local development when running this app.py
     "http://127.0.0.1:5000",      # Also for local development
-    "http://localhost:8000",      # For serving HTML with `python -m http.server`
-    "https://ai-oneprompt-qa.apps.non-core-dev.sterlingbank.com", # Deployed QA frontend URL
-    "https://ai-service-desk-dev.apps.non-core-dev.sterlingbank.com" # The API's own URL, for robust configuration
+    "http://localhost:8000"      # For serving HTML with `python -m http.server`
 ]
 
 CORS(app, origins=allowed_origins, supports_credentials=True)
